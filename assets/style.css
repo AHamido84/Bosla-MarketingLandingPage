@@ -1,0 +1,309 @@
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 600;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: "IBM Plex Sans Arabic";
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-arabic-latin-700-normal.woff2) format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/noto-naskh-arabic-arabic-700-normal.woff2) format("woff2");
+  unicode-range: U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC4,U+10EFC-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1;
+}
+
+/* ألوان وخطوط الهوية مأخوذة من business.bawsalat-alinsansa.com */
+:root {
+  --cream: #F8F8F2;
+  --ink: #1D3B42;
+  --ink-deep: #16272B;
+  --glass: #2E7D74;
+  --copper: #B57A4A;
+  --copper-light: #D4A276;
+  --copper-deep: #8E5A31;
+  --muted: #55686B;
+  --line: rgba(29, 59, 66, .14);
+  --serif: "Thmanyah Serif Display", "Noto Naskh Arabic", serif;
+  --sans: "Thmanyah Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --ease: cubic-bezier(.2, .7, .1, 1);
+  --gutter: clamp(18px, 4vw, 56px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  background:
+    radial-gradient(55% 60% at 12% 60%, rgba(46, 125, 116, .13), transparent 70%),
+    radial-gradient(40% 45% at 92% 8%, rgba(181, 122, 74, .11), transparent 70%),
+    var(--cream);
+  color: var(--ink);
+  font: 400 17px/1.75 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+p, h1 { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--glass); outline-offset: 3px; }
+
+/* الشريط العلوي */
+.bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px var(--gutter);
+  border-bottom: 1px solid var(--line);
+}
+.bar img { display: block; width: auto; height: 46px; }
+
+/* الأزرار */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color .25s;
+}
+.btn-ink { min-height: 46px; padding: 10px 22px; background: var(--ink); font-size: 15px; }
+.btn-ink:hover { background: var(--ink-deep); }
+.btn-main {
+  position: relative;
+  min-height: 62px;
+  margin-top: 22px;
+  padding: 14px 38px;
+  background: var(--copper);
+  box-shadow: 0 14px 30px -14px rgba(142, 90, 49, .8);
+  font-size: 20px;
+}
+.btn-main:hover { background: var(--copper-deep); }
+.btn-main svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform .4s var(--ease);
+}
+.btn-main:hover svg { transform: translateX(-5px); }
+
+/* المحتوى */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(20px, 3.2svh, 40px) var(--gutter) 32px;
+  text-align: center;
+}
+.audience { color: var(--copper-deep); font-size: clamp(15px, 1.5vw, 19px); font-weight: 600; }
+h1 {
+  margin-top: 4px;
+  font: 700 clamp(29px, 4vw, 52px)/1.42 var(--serif);
+  text-wrap: balance;
+}
+h1 span { display: block; color: var(--copper); }
+.lead {
+  max-width: 44em;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: clamp(16px, 1.35vw, 18px);
+  text-wrap: balance;
+}
+.note { max-width: 36em; margin-top: 14px; color: var(--muted); font-size: 15px; text-wrap: balance; }
+
+/* الفيديو: العرض مرتبط بارتفاع الشاشة عشان يبقى زر الحجز ظاهر بدون سكرول */
+.stage {
+  position: relative;
+  width: min(100%, clamp(480px, calc((100svh - 545px) * 16 / 9), 860px));
+  margin-top: 20px;
+}
+.player {
+  position: relative;
+  padding: 0 8px 8px;
+  border-radius: 20px;
+  background: var(--ink-deep);
+  box-shadow: 0 30px 60px -34px rgba(15, 29, 32, .75);
+}
+.cue {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  color: #EDEBE3;
+  font-size: 15px;
+  font-weight: 600;
+}
+.needle { flex: none; width: 22px; }
+.needle path:first-child { fill: var(--copper-light); }
+.needle path:last-child { fill: var(--glass); }
+
+.screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 13px;
+  background: var(--ink);
+  text-align: start;
+}
+.poster {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 62%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 14%;
+  -webkit-mask-image: linear-gradient(to right, #000 62%, transparent);
+  mask-image: linear-gradient(to right, #000 62%, transparent);
+}
+.who {
+  position: absolute;
+  right: 6%;
+  bottom: 9%;
+  color: #C9D3D1;
+  font-size: clamp(13px, 1.4vw, 16px);
+}
+.who strong {
+  display: block;
+  color: #fff;
+  font: 700 clamp(20px, 2.6vw, 32px)/1.5 var(--serif);
+}
+.soon {
+  position: absolute;
+  top: 9%;
+  right: 6%;
+  color: var(--copper-light);
+  font-size: 15px;
+  font-weight: 600;
+}
+.play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.play:focus-visible { outline-offset: -5px; }
+.play svg {
+  width: clamp(62px, 9vw, 84px);
+  padding: 17px;
+  border-radius: 50%;
+  background: var(--copper);
+  fill: #fff;
+  transition: background-color .25s;
+}
+.play:hover svg { background: var(--copper-deep); }
+.screen iframe, .screen video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #000;
+}
+
+/* قرص البوصلة خلف الفيديو */
+.dial {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(#0000 22%, #000 36%, #000 64%, #0000 78%);
+  mask-image: linear-gradient(#0000 22%, #000 36%, #000 64%, #0000 78%);
+}
+.dial line { stroke: var(--ink); stroke-opacity: .3; stroke-width: 1.4; }
+.dial .major { stroke: var(--copper); stroke-opacity: .9; stroke-width: 2.4; }
+.dial circle { fill: none; stroke: var(--copper); stroke-opacity: .3; }
+
+/* حركة واحدة عند فتح الصفحة: البوصلة تدور ثم تستقر على الاتجاه */
+@media (prefers-reduced-motion: no-preference) {
+  #dial { animation: settle 2.4s var(--ease) both; }
+  .needle { animation: seek 2.4s cubic-bezier(.3, .1, .2, 1) both; }
+}
+@keyframes settle { from { transform: rotate(-55deg); } }
+@keyframes seek {
+  0% { transform: rotate(-150deg); }
+  45% { transform: rotate(34deg); }
+  70% { transform: rotate(-14deg); }
+  88% { transform: rotate(5deg); }
+}
+
+footer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px var(--gutter);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
+}
+footer strong { color: var(--ink); }
+footer span { margin-inline-start: 12px; padding-inline-start: 12px; border-inline-start: 1px solid var(--copper); }
+footer a { flex: none; padding: 8px 0; }
+
+@media (max-width: 640px) {
+  .bar { padding-block: 10px; }
+  .bar img { height: 38px; }
+  .btn-ink { min-height: 44px; padding-inline: 16px; font-size: 14px; }
+  .dial { display: none; }
+  .stage { width: 100%; margin-top: 18px; }
+  .btn-main { width: 100%; padding-inline: 20px; }
+  footer span { display: block; margin: 0; padding: 0; border: 0; }
+}
