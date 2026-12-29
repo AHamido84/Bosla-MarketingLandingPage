@@ -65,5 +65,7 @@ if (source) {
     const player = createPlayer(source);
     screen.replaceChildren(player);
     player.focus();
+    // بعض متصفحات الجوال تتجاهل autoplay، فنشغّله صراحةً من نفس الضغطة
+    if (player instanceof HTMLVideoElement) player.play().catch(() => {});
   });
 }
